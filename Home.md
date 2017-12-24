@@ -400,7 +400,7 @@ coinmarketcap.ranks('gainers', '1h')
 ```python
 >>> coinmarketcap.graphs.global_cap(bitcoin=False)
 
-# Select if you want Bitcoin charts or only altcoins total capitalization
+# Select if you want to include Bitcoin charts or only altcoins total capitalization
 
 {
   "market_cap_by_available_supply": [
