@@ -395,7 +395,7 @@ coinmarketcap.ranks('gainers', '1h')
 ```
 
 - **`GET https://graphs.coinmarketcap.com/global/marketcap-total/`**
-- **`GET https://graphs.coinmarketcap.com/global/altcoin-total/`**
+- **`GET https://graphs.coinmarketcap.com/global/marketcap-altcoin/`**
 
 ```python
 >>> coinmarketcap.graphs.global_cap(bitcoin=False)
