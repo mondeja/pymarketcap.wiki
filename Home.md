@@ -429,3 +429,14 @@ coinmarketcap.ranks('gainers', '1h')
 }
 ```
 
+
+- **`GET https://files.coinmarketcap.com/static/img/coins/<size>x<size>/<currency>.png`**
+
+```python
+>>> coinmarketcap.download_logo("BTC", size=128)
+
+# Download image logo for a currency in 128x128 pixels.
+# Valid sizes are: [8, 16, 32, 64, 128]
+
+bitcoin.png
+```
