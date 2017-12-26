@@ -6,7 +6,7 @@
 >>> from pymarketcap import Pymarketcap
 >>> coinmarketcap = Pymarketcap()
 >>> coinmarketcap.ticker(<currency>)
-# <currency> can be passed through 'currency_name' or 'SYMBOL'
+# <currency> can be passed through 'currency_url_id' or 'SYMBOL'
 # in all methods and returns in json
 
 >>> coinmarketcap.ticker('ETH')
@@ -433,10 +433,11 @@ coinmarketcap.ranks('gainers', '1h')
 - **`GET https://files.coinmarketcap.com/static/img/coins/<size>x<size>/<currency>.png`**
 
 ```python
->>> coinmarketcap.download_logo("BTC", size=128)
+>>> coinmarketcap.download_logo("BTC", size=128, imagepath="logos/BTC.png")
 
 # Download image logo for a currency in 128x128 pixels.
 # Valid sizes are: [8, 16, 32, 64, 128]
+# imagepath parameter must be end with .png
 
 bitcoin.png
 ```
