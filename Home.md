@@ -94,7 +94,7 @@ coinmarketcap.symbols
 
 ### Web Parser methods
 
-#### [Currency markets](http://coinmarketcap.com/currencies/<currency>/#markets)
+#### [Currency markets](http://coinmarketcap.com/currencies/<currency>/)
 
 - **`GET http://coinmarketcap.com/currencies/<currency>/#markets`**
 
