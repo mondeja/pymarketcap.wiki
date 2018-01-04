@@ -439,5 +439,5 @@ coinmarketcap.ranks('gainers', '1h')
 # Valid sizes are: [8, 16, 32, 64, 128]
 # imagepath parameter must be end with .png
 
-bitcoin.png
+logos/BTC.png
 ```
