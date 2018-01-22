@@ -7,7 +7,7 @@
 >>> coinmarketcap = Pymarketcap()
 >>> coinmarketcap.ticker(<currency>)
 # <currency> can be passed through 'currency_url_id' or 'SYMBOL'
-# in all methods and returns in json
+# in all methods and returns in JSON format
 
 >>> coinmarketcap.ticker('ETH')
 >>> coinmarketcap.ticker('ethereum')
