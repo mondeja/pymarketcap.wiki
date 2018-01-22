@@ -12,11 +12,6 @@
 >>> coinmarketcap.ticker('ETH')
 >>> coinmarketcap.ticker('ethereum')
 
-# Add verbose=True in Pymarketcap object
-#   from string dumped responses
->>> coinmarketcap = Pymarketcap(verbose=True)
->>> coinmarketcap.ticker('STEEM')
-
 ```
 
 ### API methods
