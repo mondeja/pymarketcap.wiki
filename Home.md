@@ -5,7 +5,7 @@
 ```python
 >>> from pymarketcap import Pymarketcap
 >>> coinmarketcap = Pymarketcap()
->>> coinmarketcap.ticker(<currency>)
+>>> coinmarketcap.ticker("<currency>")
 # <currency> can be passed through 'currency_url_id' or 'SYMBOL'
 # in all methods and returns in JSON format
 
