@@ -6,11 +6,11 @@
 >>> from pymarketcap import Pymarketcap
 >>> coinmarketcap = Pymarketcap()
 >>> coinmarketcap.ticker("<currency>")
-# <currency> can be passed through 'currency_url_id' or 'SYMBOL'
+# "<currency>" can be passed through 'currency_url_id' or 'SYMBOL'
 # in all methods and returns in JSON format
 
->>> coinmarketcap.ticker('ETH')
->>> coinmarketcap.ticker('ethereum')
+>>> coinmarketcap.ticker("ETH")
+>>> coinmarketcap.ticker("ethereum")
 
 ```
 
@@ -22,7 +22,7 @@
 ```python
 # This is for convert the price in response
 # (Only works if you pass a currency)
->>> coinmarketcap.ticker('NXT', convert='EUR')
+>>> coinmarketcap.ticker("NXT", convert="EUR")
 
 # This is for limit the amount of currencies:
 # (Only works if you don't pass a currency)
