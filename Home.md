@@ -436,7 +436,7 @@ coinmarketcap.ranks('gainers', '1h')
 >>> coinmarketcap.download_logo("BTC", size=128, imagepath="logos/BTC.png")
 
 # Download image logo for a currency in 128x128 pixels.
-# Valid sizes are: [8, 16, 32, 64, 128]
+# Valid sizes are: [8, 16, 32, 64, 128, 200]
 # imagepath parameter must be end with .png
 
 logos/BTC.png
